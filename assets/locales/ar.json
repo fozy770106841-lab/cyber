@@ -1,0 +1,19 @@
+{
+  "brand": "سايفر ماستر\nبرو",
+  "nav.dashboard":   "الرئيسية",
+  "nav.cipher":      "التشفير",
+  "nav.files":       "الملفات",
+  "nav.stego":       "ستيغانوغرافي",
+  "nav.vault":       "الخزنة",
+  "nav.auditlog":    "سجل العمليات",
+  "nav.notes":       "الملاحظات",
+  "nav.passwordgen": "مولّد الباسورد",
+  "nav.integrity":   "التكامل",
+  "nav.shredder":    "الممحاة",
+  "nav.settings":    "الإعدادات",
+  "dashboard.title":    "أهلاً بيك",
+  "dashboard.subtitle": "سويتة الخصوصية — Zero-Knowledge",
+  "settings.title":    "الإعدادات",
+  "settings.language": "اللغة",
+  "settings.theme":    "الثيم"
+}

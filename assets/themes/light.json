@@ -1,0 +1,12 @@
+{
+  "name": "Day Light",
+  "colors": {
+    "bg":       "#F0F4F8",
+    "surface":  "#FFFFFF",
+    "primary":  "#0070F3",
+    "secondary":"#7C3AED",
+    "error":    "#EF4444",
+    "text":     "#1A202C",
+    "text_dim": "#718096"
+  }
+}

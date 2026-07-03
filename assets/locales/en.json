@@ -1,0 +1,19 @@
+{
+  "brand": "CipherMaster\nPro",
+  "nav.dashboard":   "Dashboard",
+  "nav.cipher":      "Cipher",
+  "nav.files":       "Files",
+  "nav.stego":       "Steganography",
+  "nav.vault":       "Vault",
+  "nav.auditlog":    "Audit Log",
+  "nav.notes":       "Notes",
+  "nav.passwordgen": "Password Gen",
+  "nav.integrity":   "Integrity",
+  "nav.shredder":    "Shredder",
+  "nav.settings":    "Settings",
+  "dashboard.title":    "Welcome back",
+  "dashboard.subtitle": "Your zero-knowledge privacy suite.",
+  "settings.title":    "Settings",
+  "settings.language": "Language",
+  "settings.theme":    "Theme"
+}

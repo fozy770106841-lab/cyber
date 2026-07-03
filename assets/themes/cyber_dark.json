@@ -1,0 +1,12 @@
+{
+  "name": "Cyber Dark",
+  "colors": {
+    "bg": "#0B0F19",
+    "surface": "#1E293B",
+    "primary": "#00FFC2",
+    "secondary": "#7C3AED",
+    "error": "#EF4444",
+    "text": "#E2E8F0",
+    "text_dim": "#94A3B8"
+  }
+}
