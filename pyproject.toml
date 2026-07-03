@@ -1,0 +1,26 @@
+[project]
+name = "ciphermaster-pro"
+version = "7.0.0"
+description = "Zero-knowledge privacy suite"
+requires-python = ">=3.10"
+dependencies = [
+    "flet>=0.24.0",
+    "cryptography>=42.0.0",
+]
+
+[tool.flet]
+app_name     = "CipherMaster Pro"
+bundle_id    = "com.ciphermaster.pro"
+product_name = "CipherMaster Pro"
+company_name = "CipherMaster"
+copyright    = "© 2025 CipherMaster Pro"
+version      = "7.0.0"
+build_number = 1
+
+[tool.flet.android]
+split_apk_by_abi = false
+permissions = [
+    "android.permission.READ_EXTERNAL_STORAGE",
+    "android.permission.WRITE_EXTERNAL_STORAGE",
+    "android.permission.INTERNET",
+]

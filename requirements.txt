@@ -1,0 +1,35 @@
+# CipherMaster Pro — Python Dependencies
+# Install everything with: pip install -r requirements.txt
+#
+# Tested with Python 3.12 / 3.13.
+
+# ── Core cryptography (REQUIRED — used by core/ciphers.py and everything
+#    that depends on it: file_crypto, steganography, database, notes, etc.)
+cryptography>=42.0.0
+
+# ── Desktop UI (REQUIRED to run desktop_ui/app.py)
+customtkinter>=5.2.0
+
+# ── Steganography + App Icon (REQUIRED — core/steganography.py and
+#    desktop_ui/app.py's window/taskbar icon both use Pillow)
+Pillow>=10.0.0
+
+# ── Vault PDF export (REQUIRED — core/vault_pdf_export.py)
+reportlab>=4.0.0
+
+# ── System tray icon (OPTIONAL — desktop_ui/tray.py)
+#    The app runs perfectly without these; the tray feature just won't
+#    activate. Uncomment to enable "minimize to tray":
+# pystray>=0.19.5
+# (Pillow is already required above and covers the tray icon's image needs)
+
+# ── Testing (OPTIONAL — only needed to run tests/)
+# pytest>=8.0.0
+
+# ── Packaging into a standalone executable (OPTIONAL — see build.spec)
+# pyinstaller>=6.0.0
+
+# ── Drag-and-Drop (OPTIONAL — enables dropping files directly onto File Encrypt)
+#    Install with: pip install tkinterdnd2
+#    Without it, the Browse button works as fallback.
+# tkinterdnd2>=0.3.0
